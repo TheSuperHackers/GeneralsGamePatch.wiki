@@ -28,7 +28,7 @@ Sections Included:
 when used in the game. This issue will be fixed soon. If you would like to help resolve this issue or test the upcoming
 fix, please let us know in the comment section of the
 *AR: [Arabic](https://github.com/TheSuperHackers/GeneralsGamePatch/pull/2546) localization edit*.
-More info in [Adding RTL markers in RTL localization for GameTextCompiler](https://github.com/TheSuperHackers/GeneralsGamePatch/discussions/2659].
+More info in [Adding RTL markers in RTL localization for GameTextCompiler](https://github.com/TheSuperHackers/GeneralsGamePatch/discussions/2659).
 
 1.3 **Leave Comments on Edits**: You can reply to existing comments or review the changes yourself. To do so, click on
 the **Files changed** tab under the pull request title. If prompted, press **Load diff** to view the changes (if an
@@ -40,7 +40,7 @@ implement. This helps us process the change faster.
 
 1.5 **Non-English Localization**: If you contributed to non-English localization (e.g., Polish), please also check these
 two branches for text changes in all languages:
- **[United States English](https://github.com/TheSuperHackers/GeneralsGamePatch/pull/2535)** and **[Missing text lines](https://github.com/TheSuperHackers/GeneralsGamePatch/pull/2571)**.
+**[United States English](https://github.com/TheSuperHackers/GeneralsGamePatch/pull/2535)** and **[Missing text lines](https://github.com/TheSuperHackers/GeneralsGamePatch/pull/2571)**.
 
 ## 2. Working on Existing Languages
 
@@ -57,8 +57,8 @@ editors. Ensure that your editor is set to save files in UTF-8 encoding to maint
 and prevent any potential issues with special characters.
 
 2.3 **Translation Tools**: I use
- **[Google Translate](https://translate.google.ca/?hl=en&tab=TT&sl=auto&tl=en&op=translate)** for quick translations,
-  but I recommend using your language dictionary in some cases. I personally use **[Multitran](https://www.multitran.com/)**
+**[Google Translate](https://translate.google.ca/?hl=en&tab=TT&sl=auto&tl=en&op=translate)** for quick translations,
+but I recommend using your language dictionary in some cases. I personally use **[Multitran](https://www.multitran.com/)**
 for this.
 
 2.4 **Grammar Checking**: For additional grammar checks, I use **[Free Grammar Checker](https://languagetool.org/)**.
